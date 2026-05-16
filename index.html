@@ -1,0 +1,491 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Sin Fronteras - Instituto de cursos virtuales. Aprende nuevas habilidades desde casa con nuestros programas de formación en línea.">
+  <title>Sin Fronteras | Cursos Virtuales</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- ============================================
+       HEADER / NAVEGACIÓN
+       ============================================ -->
+  <header class="header" id="header">
+    <div class="contenedor">
+      <!-- Logo del instituto -->
+      <a href="#inicio" class="logo">
+        <img src="logo.png" alt="Logo Sin Fronteras">
+        <span class="logo-texto">Sin <span>Fronteras</span></span>
+      </a>
+
+      <!-- Botón menú hamburguesa (móvil) -->
+      <button class="menu-toggle" id="menuToggle" aria-label="Abrir menú">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <!-- Menú de navegación -->
+      <nav>
+        <ul class="nav-lista" id="navLista">
+          <li><a href="#inicio">Inicio</a></li>
+          <li><a href="#cursos">Cursos</a></li>
+          <li><a href="#porque">Nosotros</a></li>
+          <li><a href="#testimonios">Testimonios</a></li>
+          <li><a href="#contacto">Contacto</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <!-- ============================================
+       SECCIÓN HERO
+       ============================================ -->
+  <section class="hero" id="inicio">
+    <div class="contenedor">
+      <div class="hero-contenido">
+        <!-- Etiqueta destacada -->
+        <div class="hero-badge">🎓 Educación 100% Virtual</div>
+
+        <h1>Aprende sin límites, <span>crece sin fronteras</span></h1>
+
+        <p>
+          Descubre nuestros cursos virtuales diseñados para que desarrolles
+          nuevas habilidades desde la comodidad de tu hogar. Formación flexible,
+          profesional y accesible para todos.
+        </p>
+
+        <!-- Botones de acción -->
+        <div class="hero-botones">
+          <a href="#cursos" class="btn btn-primario">Ver Cursos ➜</a>
+          <a href="#contacto" class="btn btn-secundario">Contáctanos</a>
+        </div>
+
+        <!-- Estadísticas -->
+        <div class="hero-stats">
+          <div class="stat">
+            <span class="stat-numero" data-target="1500">0</span>
+            <span class="stat-texto">Estudiantes</span>
+          </div>
+          <div class="stat">
+            <span class="stat-numero" data-target="25">0</span>
+            <span class="stat-texto">Cursos</span>
+          </div>
+          <div class="stat">
+            <span class="stat-numero" data-target="98">0</span>
+            <span class="stat-texto">% Satisfacción</span>
+          </div>
+        </div>
+      </div>
+
+      <!-- Imagen decorativa del hero -->
+      <div class="hero-imagen">📚</div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECCIÓN DE CURSOS
+       ============================================ -->
+  <section class="cursos" id="cursos">
+    <div class="contenedor">
+      <div class="seccion-titulo animar">
+        <h2>Nuestros Cursos Virtuales</h2>
+        <p>Explora nuestra oferta académica y elige el curso que impulsará tu carrera profesional</p>
+      </div>
+
+      <div class="cursos-grid">
+        <!-- Curso 1 -->
+        <div class="curso-card animar" data-curso="marketing">
+          <div class="curso-icono" style="background: linear-gradient(135deg, #1A3A6B, #2B5EA7);">
+            📱
+            <span class="curso-modalidad">Virtual</span>
+          </div>
+          <div class="curso-info">
+            <h3>Marketing Digital</h3>
+            <p>Aprende estrategias de redes sociales, SEO, publicidad online y analítica web para impulsar cualquier negocio en internet.</p>
+            <div class="curso-detalles">
+              <span class="curso-duracion">⏱ 3 meses</span>
+              <button class="btn-ver-mas" data-nombre="Marketing Digital" data-descripcion="Domina las herramientas del marketing digital moderno. Aprenderás a crear campañas en Google Ads y Meta Ads, optimizar sitios web para buscadores (SEO), gestionar redes sociales profesionalmente y analizar métricas para tomar decisiones basadas en datos." data-duracion="3 meses" data-horario="Martes y jueves, 7:00 PM - 9:00 PM">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 2 -->
+        <div class="curso-card animar" data-curso="diseno">
+          <div class="curso-icono" style="background: linear-gradient(135deg, #2B5EA7, #3A7BD5);">
+            🎨
+            <span class="curso-modalidad">Virtual</span>
+          </div>
+          <div class="curso-info">
+            <h3>Diseño Gráfico</h3>
+            <p>Domina herramientas como Photoshop, Illustrator y Canva para crear piezas visuales profesionales y atractivas.</p>
+            <div class="curso-detalles">
+              <span class="curso-duracion">⏱ 4 meses</span>
+              <button class="btn-ver-mas" data-nombre="Diseño Gráfico" data-descripcion="Desarrolla tu creatividad con herramientas profesionales de diseño. Aprenderás composición, teoría del color, tipografía, diseño de logotipos, branding y creación de material publicitario para medios digitales e impresos." data-duracion="4 meses" data-horario="Lunes y miércoles, 6:00 PM - 8:00 PM">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 3 -->
+        <div class="curso-card animar" data-curso="programacion">
+          <div class="curso-icono" style="background: linear-gradient(135deg, #1A3A6B, #3A7BD5);">
+            💻
+            <span class="curso-modalidad">Virtual</span>
+          </div>
+          <div class="curso-info">
+            <h3>Programación Web</h3>
+            <p>Construye sitios web modernos aprendiendo HTML, CSS, JavaScript y frameworks actuales desde cero.</p>
+            <div class="curso-detalles">
+              <span class="curso-duracion">⏱ 5 meses</span>
+              <button class="btn-ver-mas" data-nombre="Programación Web" data-descripcion="Conviértete en desarrollador web full-stack. Aprenderás HTML5, CSS3, JavaScript, React y Node.js. Realizarás proyectos prácticos y construirás tu portafolio profesional para ingresar al mercado laboral tecnológico." data-duracion="5 meses" data-horario="Lunes, miércoles y viernes, 7:00 PM - 9:00 PM">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 4 -->
+        <div class="curso-card animar" data-curso="ingles">
+          <div class="curso-icono" style="background: linear-gradient(135deg, #2B5EA7, #1A3A6B);">
+            🌎
+            <span class="curso-modalidad">Virtual</span>
+          </div>
+          <div class="curso-info">
+            <h3>Inglés Comunicativo</h3>
+            <p>Mejora tus habilidades en inglés con enfoque práctico en conversación, gramática y comprensión auditiva.</p>
+            <div class="curso-detalles">
+              <span class="curso-duracion">⏱ 6 meses</span>
+              <button class="btn-ver-mas" data-nombre="Inglés Comunicativo" data-descripcion="Aprende inglés de forma práctica y dinámica. Nuestro método se enfoca en la comunicación real: conversación, pronunciación, gramática aplicada y comprensión de textos. Ideal para niveles desde principiante hasta intermedio avanzado." data-duracion="6 meses" data-horario="Martes y jueves, 6:00 PM - 8:00 PM">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 5 -->
+        <div class="curso-card animar" data-curso="contabilidad">
+          <div class="curso-icono" style="background: linear-gradient(135deg, #3A7BD5, #2B5EA7);">
+            📊
+            <span class="curso-modalidad">Virtual</span>
+          </div>
+          <div class="curso-info">
+            <h3>Contabilidad Básica</h3>
+            <p>Aprende los fundamentos contables, manejo de libros, estados financieros y herramientas como Excel avanzado.</p>
+            <div class="curso-detalles">
+              <span class="curso-duracion">⏱ 3 meses</span>
+              <button class="btn-ver-mas" data-nombre="Contabilidad Básica" data-descripcion="Adquiere conocimientos sólidos en contabilidad. Aprenderás partida doble, registros contables, estados financieros, manejo de Excel para contabilidad, facturación electrónica y normativas tributarias básicas para emprendedores." data-duracion="3 meses" data-horario="Sábados, 9:00 AM - 12:00 PM">Ver más</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Curso 6 -->
+        <div class="curso-card animar" data-curso="emprendimiento">
+          <div class="curso-icono" style="background: linear-gradient(135deg, #1A3A6B, #2B5EA7);">
+            🚀
+            <span class="curso-modalidad">Virtual</span>
+          </div>
+          <div class="curso-info">
+            <h3>Emprendimiento Digital</h3>
+            <p>Descubre cómo lanzar tu propio negocio en línea, desde la idea hasta las primeras ventas.</p>
+            <div class="curso-detalles">
+              <span class="curso-duracion">⏱ 2 meses</span>
+              <button class="btn-ver-mas" data-nombre="Emprendimiento Digital" data-descripcion="Transforma tu idea en un negocio rentable. Aprenderás modelo de negocios Canvas, creación de tiendas en línea, estrategias de venta digital, finanzas para emprendedores y técnicas de pitch para conseguir inversión." data-duracion="2 meses" data-horario="Miércoles y viernes, 7:00 PM - 9:00 PM">Ver más</button>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECCIÓN POR QUÉ NOSOTROS
+       ============================================ -->
+  <section class="porque" id="porque">
+    <div class="contenedor">
+      <div class="seccion-titulo animar">
+        <h2>¿Por qué estudiar con nosotros?</h2>
+        <p>Nos comprometemos con tu crecimiento profesional ofreciéndote la mejor experiencia educativa</p>
+      </div>
+
+      <div class="porque-grid">
+        <div class="porque-card animar">
+          <span class="icono">👨‍🏫</span>
+          <h3>Docentes Expertos</h3>
+          <p>Nuestros profesores son profesionales activos con amplia experiencia en sus campos de especialización.</p>
+        </div>
+
+        <div class="porque-card animar">
+          <span class="icono">🕐</span>
+          <h3>Horarios Flexibles</h3>
+          <p>Clases en vivo y grabadas para que estudies a tu propio ritmo sin descuidar tus responsabilidades.</p>
+        </div>
+
+        <div class="porque-card animar">
+          <span class="icono">📜</span>
+          <h3>Certificación</h3>
+          <p>Al completar cada curso recibirás un certificado digital que avala tus nuevas competencias.</p>
+        </div>
+
+        <div class="porque-card animar">
+          <span class="icono">💰</span>
+          <h3>Precios Accesibles</h3>
+          <p>Planes de pago flexibles y becas disponibles para que la educación de calidad esté a tu alcance.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECCIÓN DE TESTIMONIOS
+       ============================================ -->
+  <section class="testimonios" id="testimonios">
+    <div class="contenedor">
+      <div class="seccion-titulo animar">
+        <h2>Lo que dicen nuestros estudiantes</h2>
+        <p>Historias reales de personas que transformaron su vida profesional con nuestros cursos</p>
+      </div>
+
+      <div class="testimonios-grid">
+        <!-- Testimonio 1 -->
+        <div class="testimonio-card animar">
+          <div class="testimonio-estrellas">★★★★★</div>
+          <blockquote>
+            "Gracias al curso de Marketing Digital conseguí mi primer empleo en una agencia.
+            Los profesores explican de forma clara y los proyectos prácticos me dieron la confianza que necesitaba."
+          </blockquote>
+          <div class="testimonio-autor">
+            <div class="testimonio-avatar">MR</div>
+            <div>
+              <div class="testimonio-nombre">María Rodríguez</div>
+              <div class="testimonio-curso">Marketing Digital - 2025</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 2 -->
+        <div class="testimonio-card animar">
+          <div class="testimonio-estrellas">★★★★★</div>
+          <blockquote>
+            "Empecé sin saber nada de programación y hoy trabajo como desarrollador freelance.
+            El contenido del curso es actualizado y muy bien estructurado. ¡Totalmente recomendado!"
+          </blockquote>
+          <div class="testimonio-autor">
+            <div class="testimonio-avatar">CL</div>
+            <div>
+              <div class="testimonio-nombre">Carlos López</div>
+              <div class="testimonio-curso">Programación Web - 2025</div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Testimonio 3 -->
+        <div class="testimonio-card animar">
+          <div class="testimonio-estrellas">★★★★★</div>
+          <blockquote>
+            "La flexibilidad de horarios fue clave para mí como madre de familia. Pude estudiar
+            diseño gráfico sin descuidar a mis hijos. Ahora tengo mi propio emprendimiento creativo."
+          </blockquote>
+          <div class="testimonio-autor">
+            <div class="testimonio-avatar">AG</div>
+            <div>
+              <div class="testimonio-nombre">Ana García</div>
+              <div class="testimonio-curso">Diseño Gráfico - 2024</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       SECCIÓN DE CONTACTO
+       ============================================ -->
+  <section class="contacto" id="contacto">
+    <div class="contenedor">
+      <div class="seccion-titulo animar">
+        <h2>¿Tienes preguntas? Escríbenos</h2>
+        <p>Nuestro equipo está listo para ayudarte a elegir el curso perfecto para ti</p>
+      </div>
+
+      <div class="contacto-wrapper animar">
+        <!-- Información de contacto -->
+        <div class="contacto-info">
+          <h3>Información de Contacto</h3>
+          <p>Estamos disponibles para resolver tus dudas de lunes a sábado.</p>
+
+          <div class="contacto-dato">
+            <div class="icono-contacto">📧</div>
+            <p><strong>Correo electrónico</strong>info@sinfronteras.edu</p>
+          </div>
+
+          <div class="contacto-dato">
+            <div class="icono-contacto">📞</div>
+            <p><strong>Teléfono</strong>+51 999 888 777</p>
+          </div>
+
+          <div class="contacto-dato">
+            <div class="icono-contacto">📍</div>
+            <p><strong>Dirección</strong>Av. La Educación 456, Lima, Perú</p>
+          </div>
+
+          <div class="contacto-dato">
+            <div class="icono-contacto">🕐</div>
+            <p><strong>Horario de atención</strong>Lunes a Sábado: 8:00 AM - 6:00 PM</p>
+          </div>
+        </div>
+
+        <!-- Formulario de contacto -->
+        <form class="formulario" id="formContacto">
+          <div class="campo">
+            <label for="nombre">Nombre completo</label>
+            <input type="text" id="nombre" name="nombre" placeholder="Ej: Juan Pérez" required>
+          </div>
+
+          <div class="campo">
+            <label for="email">Correo electrónico</label>
+            <input type="email" id="email" name="email" placeholder="Ej: juan@correo.com" required>
+          </div>
+
+          <div class="campo">
+            <label for="curso-interes">Curso de interés</label>
+            <select id="curso-interes" name="curso-interes" required>
+              <option value="" disabled selected>Selecciona un curso</option>
+              <option value="marketing">Marketing Digital</option>
+              <option value="diseno">Diseño Gráfico</option>
+              <option value="programacion">Programación Web</option>
+              <option value="ingles">Inglés Comunicativo</option>
+              <option value="contabilidad">Contabilidad Básica</option>
+              <option value="emprendimiento">Emprendimiento Digital</option>
+            </select>
+          </div>
+
+          <div class="campo">
+            <label for="mensaje">Mensaje</label>
+            <textarea id="mensaje" name="mensaje" placeholder="Escribe tu consulta aquí..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn-enviar" id="btnEnviar">Enviar Mensaje ➜</button>
+        </form>
+
+        <!-- Mensaje de éxito (oculto por defecto) -->
+        <div class="mensaje-exito" id="mensajeExito">
+          <div class="check">✅</div>
+          <h3>¡Mensaje enviado con éxito!</h3>
+          <p>Gracias por contactarnos. Te responderemos en un plazo máximo de 24 horas.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ============================================
+       FOOTER
+       ============================================ -->
+  <footer class="footer">
+    <div class="contenedor">
+      <div class="footer-grid">
+        <!-- Columna 1: Sobre nosotros -->
+        <div class="footer-col">
+          <h4>Sin Fronteras</h4>
+          <p>
+            Somos un instituto comprometido con la educación virtual de calidad.
+            Nuestra misión es hacer la formación profesional accesible para todas
+            las personas, sin importar su ubicación.
+          </p>
+          <!-- Redes sociales -->
+          <div class="redes-sociales">
+            <a href="#" aria-label="Facebook">📘</a>
+            <a href="#" aria-label="Instagram">📷</a>
+            <a href="#" aria-label="YouTube">▶️</a>
+            <a href="#" aria-label="LinkedIn">💼</a>
+          </div>
+        </div>
+
+        <!-- Columna 2: Cursos -->
+        <div class="footer-col">
+          <h4>Cursos</h4>
+          <ul>
+            <li><a href="#cursos">Marketing Digital</a></li>
+            <li><a href="#cursos">Diseño Gráfico</a></li>
+            <li><a href="#cursos">Programación Web</a></li>
+            <li><a href="#cursos">Inglés Comunicativo</a></li>
+            <li><a href="#cursos">Contabilidad Básica</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 3: Enlaces rápidos -->
+        <div class="footer-col">
+          <h4>Enlaces</h4>
+          <ul>
+            <li><a href="#inicio">Inicio</a></li>
+            <li><a href="#porque">Sobre Nosotros</a></li>
+            <li><a href="#testimonios">Testimonios</a></li>
+            <li><a href="#contacto">Contacto</a></li>
+          </ul>
+        </div>
+
+        <!-- Columna 4: Contacto -->
+        <div class="footer-col">
+          <h4>Contacto</h4>
+          <ul>
+            <li>📧 info@sinfronteras.edu</li>
+            <li>📞 +51 999 888 777</li>
+            <li>📍 Lima, Perú</li>
+          </ul>
+        </div>
+      </div>
+
+      <!-- Copyright -->
+      <div class="footer-copy">
+        <p>© 2025 Instituto Sin Fronteras. Todos los derechos reservados.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ============================================
+       MODAL (para detalles de cursos)
+       ============================================ -->
+  <div class="modal-overlay" id="modalOverlay">
+    <div class="modal" id="modal">
+      <button class="modal-cerrar" id="modalCerrar" aria-label="Cerrar modal">✕</button>
+      <h3 id="modalTitulo">Nombre del curso</h3>
+      <p id="modalDescripcion">Descripción del curso</p>
+      <p id="modalDuracion"><strong>Duración:</strong> --</p>
+      <p id="modalHorario"><strong>Horario:</strong> --</p>
+      <p><strong>Modalidad:</strong> 100% Virtual con clases en vivo</p>
+      <a href="#contacto" class="btn btn-primario" id="modalInscribirse">¡Quiero inscribirme!</a>
+    </div>
+  </div>
+
+  <!-- Archivo JavaScript -->
+  <script src="script.js"></script>
+
+  <!-- ============================================
+       VAPI - Asistente de Voz con IA
+       ============================================ -->
+  <vapi-widget
+    public-key="04d0a532-1181-4319-b486-006f3e0f21ab"
+    assistant-id="1661111e-18d3-4709-a75a-82e45332047d"
+    mode="voice"
+    theme="dark"
+    base-bg-color="#000000"
+    accent-color="#14B8A6"
+    cta-button-color="#000000"
+    cta-button-text-color="#ffffff"
+    border-radius="large"
+    size="full"
+    position="bottom-right"
+    title="TALK WITH AI"
+    start-button-text="Start"
+    end-button-text="End Call"
+    chat-first-message="Hey, How can I help you today?"
+    chat-placeholder="Type your message..."
+    voice-show-transcript="true"
+    consent-required="true"
+    consent-title="Terms and conditions"
+    consent-content='By clicking "Agree," and each time I interact with this AI agent, I consent to the recording, storage, and sharing of my communications with third-party service providers, and as otherwise described in our Terms of Service.'
+    consent-storage-key="vapi_widget_consent">
+  </vapi-widget>
+
+  <!-- VAPI SDK -->
+  <script src="https://unpkg.com/@vapi-ai/client-sdk-react/dist/embed/widget.umd.js" async type="text/javascript"></script>
+
+</body>
+</html>
